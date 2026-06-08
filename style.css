@@ -1,0 +1,152 @@
+:root {
+    --white: #FFFFFF;
+    --grey: #F5F5F5;
+    --black: #333333;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--black);
+    background-color: var(--white);
+    font-weight: 300;
+}
+
+h1 {
+    font-size: 68px;
+    line-height: 72px;
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+h1 strong {
+    font-size: 115px;
+    line-height: 115px;
+    font-weight: 700;
+    display: block;
+}
+
+h2 {
+    font-size: 56px;
+    line-height: 65px;
+    font-weight: 300;
+}
+
+h2 strong,
+h3 strong,
+p strong {
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 300;
+}
+
+p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 300;
+}
+
+a {
+    color: var(--black);
+    text-decoration: underline;
+}
+
+.btn-custom {
+    font-size: 12px;
+    font-weight: 300;
+    padding: 12px 25px;
+}
+
+.btn-custom:hover {
+    background-color: transparent !important;
+    color: var(--black) !important;
+    border-color: var(--black) !important;
+}
+
+.hero-section {
+    padding: 100px 0 0;
+    min-height: 630px;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.bg-grey {
+    background-color: var(--grey);
+}
+
+.icon-box {
+    max-width: 305px;
+}
+
+.framework-box {
+    max-width: 295px;
+}
+
+.form-card {
+    background: var(--white);
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.form-check--small .form-check-label {
+    font-size: 12px;
+    line-height: 18px;
+}
+
+footer {
+    padding: 80px 0 40px;
+    border-top: 1px solid #eeeeee;
+}
+
+.footer-heading {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--black);
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 992px) {
+    h1 {
+        font-size: 42px;
+        line-height: 48px;
+    }
+
+    h1 strong {
+        font-size: 56px;
+        line-height: 60px;
+    }
+
+    h2 {
+        font-size: 36px;
+        line-height: 44px;
+    }
+
+    .hero-section {
+        padding: 60px 0 80px;
+        min-height: auto;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .form-card {
+        padding: 30px 20px;
+    }
+
+    footer {
+        padding: 60px 0 30px;
+    }
+
+    .framework-box,
+    .icon-box {
+        max-width: 100%;
+    }
+}
